@@ -1,0 +1,1 @@
+main.py doesn't generate the entry — it just shutil.copies a PNG someone committed by hand and calls it AI art.
